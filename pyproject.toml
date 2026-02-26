@@ -1,0 +1,7 @@
+[project]
+name = "build-my-own-http-server"
+version = "0.1.0"
+description = "My HTTp server built from scratch in Python"
+requires-python = ">=3.11"
+
+dependencies = []
